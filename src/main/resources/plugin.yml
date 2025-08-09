@@ -1,0 +1,4 @@
+name: PunchGreeting
+version: '1.0-SNAPSHOT'
+main: com.github.a1_iput.punchGreeting.PunchGreeting
+api-version: '1.21'
